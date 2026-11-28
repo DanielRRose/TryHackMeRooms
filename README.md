@@ -13,6 +13,7 @@ while others currently have notes in progress.
 | [ItsyBitsy](./THM_ItsyBitsy/) | [Write-up](./THM_ItsyBitsy/README.md) / [Notes](./THM_ItsyBitsy/notes.txt) |
 | [Log Analysis with SIEM](./THM_Log_Analysis_with_SIEM/) | [Write-up](./THM_Log_Analysis_with_SIEM/README.md) |
 | [Shadow Trace](./THM_Shadow_Trace/) | [Write-up](./THM_Shadow_Trace/README.md) |
+| [Tempest](./THM_Tempest/) | [Write-up](./THM_Tempest/README.md) / [Notes](./THM_Tempest/notes.txt) |
 
 ## Using the write-ups
 
