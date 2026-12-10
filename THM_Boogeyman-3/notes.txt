@@ -1,0 +1,6 @@
+Start of THM Boogeyman-3 Notes
+
+## Observations
+
+- The Boogeyman-3 challenge involves analyzing phishing alerts and determining their validity.
+- Alerts may include suspicious URLs, blacklisted IPs, or unusual email activity.
