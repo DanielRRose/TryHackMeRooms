@@ -1,0 +1,69 @@
+# Case report for Alert ID: 8817, Alert Rule: Inbound Email Containing Suspicious External Link
+
+## True Positive
+
+### Alert Information
+
+- **ID:** 8817
+- **Alert:** Inbound Email Containing Suspicious External Link
+
+### Report
+
+**Time of Activity**
+
+- 12/9/26 7:08:46.882 PM
+
+**Affected Entities**
+
+- **User:** Charlotte Allen
+- **Department:** Web Development
+- **Email:** c.allen@thetrydaily.thm
+- **Workstation:** win-3463
+- **IP:** 10.20.2.25
+
+**Reason for Classifying as a True Positive**
+
+After reviewing the logs, the alert was determined to be a true positive.
+At 12/9/26 7:08:46.882 PM, Charlotte Allen
+(c.allen@thetrydaily.thm) received an inbound email containing one or more
+external links with potentially suspicious characteristics. The sender was
+no-reply@m1crosoftsupport.co.
+
+After analyzing the sender's email through TryDetectThis, it was reported as
+malicious. The email impersonates Microsoft Support, and the sender domain
+uses the character `1` instead of `i`. It also creates a sense of urgency by
+claiming that unusual sign-in activity occurred on the recipient's Microsoft
+account.
+
+The email encourages the recipient to click the malicious URL found in the
+body, https://m1crosoftsupport.co/login, to secure their Microsoft account.
+The URL was reported as malicious by TryDetectThis. This is likely a credential
+harvesting attempt designed to convince the recipient to enter Microsoft
+account details into a fraudulent Microsoft Support site.
+
+The logs also show a connection from source IP 10.20.2.25, associated with
+Charlotte Allen's workstation, win-3463, to the reported malicious URL. The
+firewall allowed the connection instead of blocking it.
+
+**Reason for Escalating the Alert**
+
+The firewall allowed a connection to a reported malicious credential-harvesting
+URL. Charlotte Allen's credentials or systems may be compromised. Deeper
+investigation is required to determine the total impact of the event.
+Recommend that a Level 2 analyst perform the investigation.
+
+**Recommended Remediation Actions**
+
+- Provide security awareness training to Charlotte Allen.
+- Revoke and reset Charlotte Allen's passwords in case they were compromised.
+- Isolate workstation win-3463 and IP address 10.20.2.25.
+- Perform a deeper analysis of the event and take appropriate remediation
+  actions if needed.
+- Update the firewall to block all known attempts involving the malicious
+  domain m1crosoftsupport.co and IP address 45.148.10.131.
+
+**Attack Indicators**
+
+- **Malicious URL:** https://m1crosoftsupport.co/login
+- **Malicious IP:** 45.148.10.131
+- **Brand impersonation domain:** no-reply@m1crosoftsupport.co

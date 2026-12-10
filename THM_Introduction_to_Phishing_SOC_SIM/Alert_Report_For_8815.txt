@@ -1,0 +1,56 @@
+# Case report for Alert ID: 8815, Alert Rule: Inbound Email Containing Suspicious External Link
+
+## True Positive
+
+### Alert Information
+
+- **ID:** 8815
+- **Alert:** Inbound Email Containing Suspicious External Link
+
+### Report
+
+**Time of Activity**
+
+- 12/9/26 7:05:19.882 PM
+
+**Affected Entities**
+
+- **User:** Hannah Harris
+- **Department:** Human Resources
+- **Email:** h.harris@thetrydaily.thm
+- **Workstation:** win-3457
+- **IP:** 10.20.2.17
+
+**Reason for Classifying as a True Positive**
+
+After reviewing the logs, the alert was determined to be a true positive.
+At 12/9/26 7:05:19.882 PM, Hannah Harris
+(h.harris@thetrydaily.thm) received a brand impersonation phishing email from
+sender urgents@amazon.biz.
+
+The email subject, "Your Amazon Package Couldn't Be Delivered - Action
+Required," creates a sense of urgency and prompts the user to take action by
+clicking the URL found in the body of the email. These characteristics indicate
+a social engineering tactic consistent with brand impersonation phishing.
+
+After reviewing the logs, an attempt was made to connect to the malicious URL
+http://bit.ly/3sHkX3da12340 from source IP 10.20.2.17. This IP address belongs
+to Hannah Harris at workstation win-3457. The firewall blocked the connection.
+
+**Reason for Escalating the Alert**
+
+No escalation is required because the firewall blocked the attempted connection.
+
+**Recommended Remediation Actions**
+
+- Provide security and phishing awareness training to Hannah Harris.
+- Update the email filter to block the malicious URL
+  http://bit.ly/3sHkX3da12340 and IP address 67.199.248.11, both of which
+  are reported as malicious by TryDetectThis.
+
+**Attack Indicators**
+
+- **Destination IP:** 67.199.248.11
+- **Destination Port:** 80
+- **Malicious URL:** http://bit.ly/3sHkX3da12340
+- **Brand impersonation domain:** urgents@amazon.biz

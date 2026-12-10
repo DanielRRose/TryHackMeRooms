@@ -1,0 +1,36 @@
+# Case report for Alert ID: 8814, Alert Rule: Inbound Email Containing Suspicious External Link
+
+## False Positive
+
+### Alert Information
+
+- **ID:** 8814
+- **Alert:** Inbound Email Containing Suspicious External Link
+
+### Report
+
+**Time of Activity**
+
+- 12/9/26 2:04 PM
+
+**Affected Entities**
+
+- **Sender:** onboarding@hrconnex.thm
+- **Recipient:** j.garcia@thetrydaily.thm
+- **URL:** https://hrconnex.thm/onboarding/15400654060/j.garcia
+
+**Reason for Classifying as a False Positive**
+
+The alert was determined to be a false positive because the sender,
+onboarding@hrconnex.thm, was reported as clean by TryDetectThis. The URL found
+in the email body, https://hrconnex.thm/onboarding/15400654060/j.garcia, was
+also reported as non-malicious. No attachments were found in the email.
+
+**Reason for Escalating the Alert**
+
+- No escalation is required because the sender and URL are not malicious.
+
+**Recommended Remediation Actions**
+
+- Update the email filter and alert rule to account for the sender domain
+  onboarding@hrconnex.thm and the related URL pattern.
